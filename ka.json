@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "language": "ka",
+  "categories": {
+    "Boarding Change": "ჩასხდომის ადგილის ცვლილება",
+    "Planned - Stops Skipped": "გეგმური ცვლილება — გაჩერებების გამოტოვება"
+  },
+  "phrases": {
+    "34 St-Hudson Yards-bound [7] trains are running with delays after we removed a train car in need of cleaning from service at Mets-Willets Point.": "34 St-Hudson Yards-ის მიმართულებით [7] მატარებლები იგვიანებენ. სადგურზე Mets-Willets Point ერთი ვაგონი დასასუფთავებლად მოძრაობიდან მოვხსენით.",
+    "Downtown [F] trains are running with delays after we moved a train that had its brakes activated at York St.": "Downtown-ის მიმართულებით [F] მატარებლები იგვიანებენ. სადგურზე York St ერთ-ერთი მატარებლის მუხრუჭები ამოქმედდა და მატარებელი გადავიყვანეთ.",
+    "Additional Changes:": "დამატებითი ცვლილებები",
+    "Listen for announcements on your train to hear how it will run.": "თქვენი მატარებლის მარშრუტის გასაგებად მოუსმინეთ განცხადებებს მატარებელში.",
+    "Downtown [F] trains have resumed making scheduled stops.": "Downtown-ის მიმართულებით [F] კვლავ ჩერდება განრიგით გათვალისწინებულ ყველა სადგურზე."
+  }
+}
