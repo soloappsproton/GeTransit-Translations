@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "language": "ka",
   "categories": {
     "Boarding Change": "ჩასხდომის ადგილის ცვლილება",
@@ -10,6 +10,11 @@
     "Downtown [F] trains are running with delays after we moved a train that had its brakes activated at York St.": "Downtown-ის მიმართულებით [F] მატარებლები იგვიანებენ. სადგურზე York St ერთ-ერთი მატარებლის მუხრუჭები ამოქმედდა და მატარებელი გადავიყვანეთ.",
     "Additional Changes:": "დამატებითი ცვლილებები",
     "Listen for announcements on your train to hear how it will run.": "თქვენი მატარებლის მარშრუტის გასაგებად მოუსმინეთ განცხადებებს მატარებელში.",
-    "Downtown [F] trains have resumed making scheduled stops.": "Downtown-ის მიმართულებით [F] კვლავ ჩერდება განრიგით გათვალისწინებულ ყველა სადგურზე."
+    "Downtown [F] trains have resumed making scheduled stops.": "Downtown-ის მიმართულებით [F] კვლავ ჩერდება განრიგით გათვალისწინებულ ყველა სადგურზე.",
+    "The BxM6 trip scheduled to depart from Metropolitan Ave/Unionport Rd at 8:00 PM will not run.": "გაუქმებულია BxM6-ის რეისი, რომელიც Metropolitan Ave/Unionport Rd-იდან 8:00 PM-ზე უნდა გასულიყო.",
+    "The following BxM1 trips will not run:\n\nFrom Riverdale Ave/W 261st St: 7:30 PM\n\nFrom 3rd Ave/E 33rd St: 5:50 PM and 8:50 PM": "გაუქმებულია BxM1-ის შემდეგი რეისები\n\nRiverdale Ave/W 261st St-იდან — 7:30 PM\n\n3rd Ave/E 33rd St-იდან — 5:50 PM და 8:50 PM",
+    "The following BxM2 bus trips will not run:\n\nFrom 6th Ave/W 35th St: 5:30 PM, 7:30 PM, and 8:30 PM\n\nFrom Riverdale Ave/W 261st St: 6:00 PM and 7:00 PM": "გაუქმებულია BxM2-ის შემდეგი რეისები\n\n6th Ave/W 35th St-იდან — 5:30 PM, 7:30 PM და 8:30 PM\n\nRiverdale Ave/W 261st St-იდან — 6:00 PM და 7:00 PM",
+    "We're running as much service as we can with the operators we have available.": "ხელმისაწვდომი მძღოლების რაოდენობის გათვალისწინებით, ავტობუსები მაქსიმალური სიხშირით მოძრაობენ.",
+    "We’re running as much service as we can with the bus operators we have available.": "ხელმისაწვდომი მძღოლების რაოდენობის გათვალისწინებით, ავტობუსები მაქსიმალური სიხშირით მოძრაობენ."
   }
 }
