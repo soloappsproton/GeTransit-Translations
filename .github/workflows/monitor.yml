@@ -1,0 +1,21 @@
+name: Georgian alert review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate Georgian dictionary
+        run: python3 monitor.py --validate
+      - name: Check for new MTA wording
+        run: python3 monitor.py
