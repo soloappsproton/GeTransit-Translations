@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "language": "ka",
   "categories": {
     "Boarding Change": "ჩასხდომის ადგილის ცვლილება",
@@ -15,6 +15,8 @@
     "The following BxM1 trips will not run:\n\nFrom Riverdale Ave/W 261st St: 7:30 PM\n\nFrom 3rd Ave/E 33rd St: 5:50 PM and 8:50 PM": "გაუქმებულია BxM1-ის შემდეგი რეისები\n\nRiverdale Ave/W 261st St-იდან — 7:30 PM\n\n3rd Ave/E 33rd St-იდან — 5:50 PM და 8:50 PM",
     "The following BxM2 bus trips will not run:\n\nFrom 6th Ave/W 35th St: 5:30 PM, 7:30 PM, and 8:30 PM\n\nFrom Riverdale Ave/W 261st St: 6:00 PM and 7:00 PM": "გაუქმებულია BxM2-ის შემდეგი რეისები\n\n6th Ave/W 35th St-იდან — 5:30 PM, 7:30 PM და 8:30 PM\n\nRiverdale Ave/W 261st St-იდან — 6:00 PM და 7:00 PM",
     "We're running as much service as we can with the operators we have available.": "ხელმისაწვდომი მძღოლების რაოდენობის გათვალისწინებით, ავტობუსები მაქსიმალური სიხშირით მოძრაობენ.",
-    "We’re running as much service as we can with the bus operators we have available.": "ხელმისაწვდომი მძღოლების რაოდენობის გათვალისწინებით, ავტობუსები მაქსიმალური სიხშირით მოძრაობენ."
+    "We’re running as much service as we can with the bus operators we have available.": "ხელმისაწვდომი მძღოლების რაოდენობის გათვალისწინებით, ავტობუსები მაქსიმალური სიხშირით მოძრაობენ.",
+    "Planned Service Reminder\nIn Manhattan, uptown [2][3] trains run local from Times Sq-42 St to 96 St.": "შეგახსენებთ გეგმურ ცვლილებას\nმანჰეტენზე ჩრდილოეთის მიმართულებით მოძრავი [2][3] მატარებლები Times Sq-42 St-იდან 96 St-მდე ყველა სადგურზე ჩერდებიან.",
+    "Uptown [2][3] trains are running with delays after we requested NYPD for someone being disruptive on a train at 125 St.": "ჩრდილოეთის მიმართულებით მოძრავი [2][3] მატარებლები იგვიანებენ. სადგურზე 125 St მატარებელში წესრიგის დარღვევის გამო ნიუ-იორკის პოლიცია გამოვიძახეთ."
   }
 }
